@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RevMax Repuestos | Todas las Marcas</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">RPM</span>
+            <h1>RevMax</h1>
+        </div>
+        <nav class="nav-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#catalogo">Catálogo</a>
+            <a href="#marcas">Marcas</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <div class="header-actions">
+            <button class="btn btn-outline" id="loginBtn">Iniciar Sesión</button>
+            <button class="btn btn-primary" id="cartBtn">🛒 Carrito <span class="badge">0</span></button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="hero-title">Rendimiento <span>Extremo</span><br>Para Tu Vehículo.</h2>
+            <p class="hero-subtitle">Encuentra repuestos originales y de alta competencia para todas las marcas. Envío rápido y seguro a nivel nacional.</p>
+            
+            <div class="search-box">
+                <form id="searchForm" class="search-form">
+                    <div class="form-group">
+                        <label for="marca">Marca</label>
+                        <select id="marca" required>
+                            <option value="">Selecciona</option>
+                            <option value="toyota">Toyota</option>
+                            <option value="ford">Ford</option>
+                            <option value="bmw">BMW</option>
+                            <option value="honda">Honda</option>
+                            <option value="audi">Audi</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="modelo">Modelo</label>
+                        <select id="modelo" required disabled>
+                            <option value="">Selecciona</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="anio">Año</label>
+                        <select id="anio" required disabled>
+                            <option value="">Selecciona</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-search">🔍 Buscar Pieza</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categorías Destacadas -->
+    <section class="categories" id="catalogo">
+        <div class="section-title">
+            <h2>Nuestras Categorías</h2>
+            <p>Todo lo que tu motor necesita, en un solo lugar.</p>
+        </div>
+        <div class="grid-categories">
+            <div class="category-card">
+                <div class="cat-icon">🔧</div>
+                <h3>Motor</h3>
+                <p>Pistones, válvulas y turbos de alta eficiencia.</p>
+            </div>
+            <div class="category-card">
+                <div class="cat-icon">⚡</div>
+                <h3>Sistema Eléctrico</h3>
+                <p>Baterías, alternadores y cableado premium.</p>
+            </div>
+            <div class="category-card">
+                <div class="cat-icon">🛑</div>
+                <h3>Frenos</h3>
+                <p>Discos perforados y pastillas de cerámica.</p>
+            </div>
+            <div class="category-card">
+                <div class="cat-icon">🏎️</div>
+                <h3>Suspensión</h3>
+                <p>Amortiguadores y sistemas de dirección exactos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos Destacados -->
+    <section class="featured-products">
+        <div class="section-title">
+            <h2>Productos Destacados</h2>
+            <p>Las piezas más buscadas por los profesionales.</p>
+        </div>
+        <div class="grid-products">
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="assets/part_engine.png" alt="Motor V8">
+                </div>
+                <div class="product-info">
+                    <span class="product-brand">MTech Performance</span>
+                    <h4>Bloque de Motor V8 Premium</h4>
+                    <div class="product-price">$ 4,500.00</div>
+                    <button class="btn btn-primary add-to-cart">Agregar al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="assets/part_brakes.png" alt="Frenos de Disco">
+                </div>
+                <div class="product-info">
+                    <span class="product-brand">Brembo Pro</span>
+                    <h4>Calipers Rojos y Disco Perforado</h4>
+                    <div class="product-price">$ 890.00</div>
+                    <button class="btn btn-primary add-to-cart">Agregar al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="assets/part_suspension.png" alt="Suspensión">
+                </div>
+                <div class="product-info">
+                    <span class="product-brand">RideDynamics</span>
+                    <h4>Kit de Suspensión Deportiva</h4>
+                    <div class="product-price">$ 1,200.00</div>
+                    <button class="btn btn-primary add-to-cart">Agregar al Carrito</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marcas Section -->
+    <section class="brands-section" id="marcas">
+        <div class="section-title">
+            <h2>Trabajamos con Todas las Marcas</h2>
+        </div>
+        <div class="brand-scroll">
+            <div class="brand-track">
+                <span>TOYOTA</span>
+                <span>NISSAN</span>
+                <span>FORD</span>
+                <span>CHEVROLET</span>
+                <span>BMW</span>
+                <span>AUDI</span>
+                <span>MERCEDES-BENZ</span>
+                <span>VOLKSWAGEN</span>
+                <span>HONDA</span>
+                <span>HYUNDAI</span>
+                <span>KIA</span>
+                <!-- Duplicate for infinite scroll -->
+                <span>TOYOTA</span>
+                <span>NISSAN</span>
+                <span>FORD</span>
+                <span>CHEVROLET</span>
+                <span>BMW</span>
+                <span>AUDI</span>
+                <span>MERCEDES-BENZ</span>
+                <span>VOLKSWAGEN</span>
+                <span>HONDA</span>
+                <span>HYUNDAI</span>
+                <span>KIA</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contacto">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo">
+                    <span class="logo-icon">RPM</span>
+                    <h2>RevMax</h2>
+                </div>
+                <p>Tu aliado estratégico para mantener tu vehículo en las mejores condiciones con repuestos originales de calidad garantizada.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#catalogo">Catálogo Completo</a></li>
+                    <li><a href="#marcas">Consulta por Marca</a></li>
+                    <li><a href="#">Términos y Condiciones</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Soporte</h3>
+                <ul>
+                    <li><a href="#">Centro de Ayuda</a></li>
+                    <li><a href="#">Garantías y Devoluciones</a></li>
+                    <li><a href="#">Sigue tu Pedido</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contáctanos</h3>
+                <p>📍 Av. de los Motores 1234, Ciudad Mecánica.</p>
+                <p>📞 +1 (555) 123-4567</p>
+                <p>✉️ ventas@revmax.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 RevMax Repuestos. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
